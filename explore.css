@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+}
+body {
+    background: #0d0d0d;
+    color: white;
+    padding-bottom: 50px;
+}
+/* HEADER */
+header {
+    background: linear-gradient(45deg, #00f7ff, #000000);
+    padding: 20px;
+    text-align: center;
+}
+.logo {
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+/* TITLE SECTION */
+.title-section {
+    text-align: center;
+    padding: 30px 20px;
+}
+.title-section h2 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+/* GALLERY */
+.explore-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+.explore-gallery .card {
+    background: #1a1a1a;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform .3s, box-shadow .3s;
+}
+.explore-gallery .card:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 20px rgb(0, 238, 255);
+}
+.explore-gallery img,
+.explore-gallery video {
+    width: 100%;
+    display: block;
+}
+.card-info {
+    padding: 12px;
+    text-align: center;
+}
+.card-info h3 {
+    font-size: 18px;
+    margin-top: 5px;
+}

@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+}
+body {
+    background: #0d0d0d;
+    color: white;
+    padding-bottom: 50px;
+}
+/* HEADER */
+header {
+    background: linear-gradient(45deg, #ff0000, #990000);
+    padding: 20px;
+    text-align: center;
+}
+.logo {
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+/* CONTACT SECTION */
+.contact-container {
+    max-width: 800px;
+    margin: auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+.contact-header h2 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+.contact-header p {
+    font-size: 16px;
+    color: #ccc;
+}
+.contact-box {
+    background: #1a1a1a;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px red;
+    animation: fadeIn 0.7s ease;
+}
+.contact-box input, 
+.contact-box textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+}
+textarea {
+    height: 130px;
+    resize: none;
+}
+.contact-box button {
+    width: 100%;
+    padding: 12px;
+    background: red;
+    border: none;
+    color: white;
+    font-size: 17px;
+    border-radius: 8px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.contact-box button:hover {
+    background: #b30000;
+}
+.success {
+    color: #00ff88;
+    margin-top: 15px;
+    font-size: 16px;
+    min-height: 20px;
+}
+/* Animation */
+@keyframes fadeIn {
+    from {
+        transform: translateY(25px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile - SuperCar Hub</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <h1 class="logo">SuperCar Hub</h1>
+        <br>
+    <nav>
+        <a href="explore.html">🤯Explore</a>
+        <a href="about.html">🥸About</a>
+        <a href="home.html">😶‍🌫️Upload</a>
+        <a href="contact.html">📨Contact</a>
+    </nav>
+
+<link rel="stylesheet" href="links.css">
+    </header>
+    <!-- PROFILE SECTION -->
+    <section class="profile">
+        <img src="FB_IMG_1744711133237.jpg" alt="User Avatar" class="avatar">
+        <h2 id="username">SuperCar Lover</h2>
+        <br>
+        <p id="bio">Welcome to my garage! I love hypercars and V12 engines.</p>
+        <button class="edit-btn" onclick="toggleEdit()">Edit Profile</button>
+        <!-- EDIT FORM -->
+        <div class="edit-section" id="editSection">
+            <input type="text" id="nameInput" placeholder="Enter your name">
+            <input type="text" id="bioInput" placeholder="Enter your bio">
+            <button onclick="saveProfile()">Save</button>
+        </div>
+    </section>
+    <!-- USER UPLOADS -->
+    <section class="gallery">
+        <h2>Your Supercar Uploads</h2>
+        <br>        
+        <div class="gallery-container" id="userUploads"></div>
+    </section>
+    <script src="profile.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - SuperCar Hub</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="container">
+        <!-- LOGIN FORM -->
+        <div class="form-box" id="loginBox">
+            <h2>Login</h2>
+            <input type="text" id="loginUser" placeholder="Username">
+            <input type="password" id="loginPass" placeholder="Password">
+            <button onclick="login()">Login</button>
+            <p class="switch">Don't have an account?
+                <a onclick="showSignup()">Create one</a>
+            </p>
+        </div>
+        <!-- SIGNUP FORM -->
+        <div class="form-box hidden" id="signupBox">
+            <h2>Create Account</h2>
+            <input type="text" id="signupUser" placeholder="Choose Username">
+            <input type="password" id="signupPass" placeholder="Choose Password">
+            <button onclick="signup()">Signup</button>
+            <p class="switch">Already have an account?
+                <a onclick="showLogin()">Login</a>
+            </p>
+        </div>
+    </div>
+<script src="login.js"></script>
+</body>

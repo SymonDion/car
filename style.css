@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+}
+body {
+    background: #001a24;
+    color: white;
+    padding-bottom: 50px;
+    text-align: center;
+}
+/* HEADER */
+header {
+    background: linear-gradient(45deg, #110297, #070000);
+    padding: 20px;
+    border: 2px solid rgb(2, 150, 187);
+    text-align: center;
+}
+.logo {
+    font-size: 32px;
+    color: rgb(247, 248, 248);
+    letter-spacing: 2px;
+    
+    text-decoration: none;
+    box-shadow: 0 12px 40px rgb(2, 2, 2);
+    padding: 0.5rem;
+    border-radius:  15px;
+    border: 2px solid rgba(248, 245, 245, 0.281);
+
+}
+
+header,nav{
+    padding: 1rem;
+}
+nav a{
+    font-size: small;
+    padding: 1rem;
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(253, 252, 252);
+    background: rgba(0, 6, 12, 0.815);
+    border-radius: 10px;
+      
+}
+li a{
+    color: white;
+    padding: 1rem;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 1000;
+    background: rgba(4, 21, 253, 0.644);
+    border: 1px solid white;
+    border-radius: 7px;
+    animation: glow 2s infinite alternate;
+    box-shadow: 0 3px 30px black;
+}
+@keyframes glow{
+    from { text-shadow: 0 0 10px rgb(0, 10, 0); }
+    to   { text-shadow: 0 0 20px rgb(253, 236, 1) ; }
+}
+li a:hover{
+    background: black;
+}
+/* UPLOAD SECTION */
+.upload-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+.upload-section h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+.upload-section input {
+    margin: 15px 0;
+}
+.upload-section button {
+    padding: 10px 25px;
+    background: red;
+    font-size: 3px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 6px;
+    transition: 0.7s;
+}
+.upload-section button:hover {
+    background: #080170;
+    border: 1px solid white;
+}
+/* GALLERY */
+.gallery {
+    text-align: center;
+    margin-top: 30px;
+}
+.gallery h2 {
+    margin-bottom: 20px;
+    text-decoration: underline;
+}
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 0 20px;
+}
+.gallery-container div {
+    background: #1a1a1a;
+    padding: 10px;
+    border-radius: 10px;
+    transition: transform .3s;
+}
+.gallery-container div:hover {
+    transform: scale(1.05);
+}
+.gallery-container img,
+.gallery-container video {
+    width: 100%;
+    border-radius: 10px;
+}

@@ -1,0 +1,67 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+}
+body {
+    background: #0d0d0d;
+    color: white;
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+    width: 350px;
+    padding: 20px;
+}
+.form-box {
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 0 15px red;
+    animation: pop 0.4s ease;
+}
+@keyframes pop {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+.form-box h2 {
+    margin-bottom: 20px;
+}
+.form-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 6px;
+    outline: none;
+}
+.form-box button {
+    width: 100%;
+    padding: 12px;
+    background: red;
+    color: white;
+    font-size: 16px;
+    border: none;
+    margin-top: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.form-box button:hover {
+    background: #b30000;
+}
+.switch {
+    margin-top: 10px;
+    font-size: 14px;
+}
+.switch a {
+    color: red;
+    cursor: pointer;
+}
+.hidden {
+    display: none;
+}
